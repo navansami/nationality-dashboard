@@ -1,0 +1,4412 @@
+[
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 14.0,
+"roomNights": 34.02
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Algeria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Bulgaria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Czech Republic",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Ethiopia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 19.02
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 22.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Israel",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Kenya",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "South Korea",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Portugal",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 9.0,
+"roomNights": 26.01
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 14.0,
+"roomNights": 82.04
+},
+{
+"year": 2026,
+"month": 7,
+"day": 1,
+"date": "2026-07-01",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 8.0,
+"roomNights": 10.4
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 9.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Iraq",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Israel",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Kazakhstan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Oman",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Poland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 9.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 17.0,
+"roomNights": 136.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 2,
+"date": "2026-07-02",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 50.0,
+"roomNights": 95.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Armenia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 22.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Iraq",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 24.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Kenya",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Lithuania",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Pakistan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Sweden",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 21.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 9.0,
+"roomNights": 49.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 3,
+"date": "2026-07-03",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 59.0,
+"roomNights": 100.3
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Egypt",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Greece",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Palestine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 35.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Sweden",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 22.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 14.0,
+"roomNights": 99.4
+},
+{
+"year": 2026,
+"month": 7,
+"day": 4,
+"date": "2026-07-04",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 20.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 6.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 27.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Egypt",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Greece",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 6.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 18.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 15.0,
+"roomNights": 79.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 5,
+"date": "2026-07-05",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 15.0,
+"roomNights": 100.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 7.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Czech Republic",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Egypt",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 28.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Hungary",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 16.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Latvia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 17.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 21.0,
+"roomNights": 113.4
+},
+{
+"year": 2026,
+"month": 7,
+"day": 6,
+"date": "2026-07-06",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 18.0,
+"roomNights": 108.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 24.96
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Portugal",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Serbia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Tajikistan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 7.0,
+"roomNights": 42.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 7,
+"date": "2026-07-07",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 10.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 10.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 4.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Kazakhstan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Latvia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Romania",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 16.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 17.0,
+"roomNights": 89.93
+},
+{
+"year": 2026,
+"month": 7,
+"day": 8,
+"date": "2026-07-08",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 10.0,
+"roomNights": 27.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 31.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 7.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 15.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 8.0,
+"roomNights": 26.96
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "Tajikistan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 9,
+"date": "2026-07-09",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 51.0,
+"roomNights": 81.6
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Croatia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Czech Republic",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 22.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Greece",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Kazakhstan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 16.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 22.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 10,
+"date": "2026-07-10",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 38.0,
+"roomNights": 57.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Azerbaijan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": null
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Philippines",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Portugal",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 13.0,
+"roomNights": 65.91
+},
+{
+"year": 2026,
+"month": 7,
+"day": 11,
+"date": "2026-07-11",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 14.0,
+"roomNights": 22.4
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Algeria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Brazil",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 4.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 32.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 48.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 13.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Serbia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 32.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 12,
+"date": "2026-07-12",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 13.0,
+"roomNights": 15.6
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 24.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Brazil",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 6.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 18.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Israel",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Oman",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 19.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 16.0,
+"roomNights": 70.4
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 13,
+"date": "2026-07-13",
+"country": "Uzbekistan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 16.0,
+"roomNights": 32.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Azerbaijan",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Brazil",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 24.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 7.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Iraq",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 13.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Kazakhstan",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 28.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Oman",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 32.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 14,
+"date": "2026-07-14",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 10.0,
+"roomNights": 17.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Algeria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 27.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Brazil",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Cyprus",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 8.0,
+"roomNights": 52.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Italy",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 13.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 21.6
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 30.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 15,
+"date": "2026-07-15",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 10.0,
+"roomNights": 18.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Czech Republic",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Egypt",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 16.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Portugal",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 9.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Sweden",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 18.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 10.0,
+"roomNights": 65.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 16,
+"date": "2026-07-16",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 40.0,
+"roomNights": 60.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Egypt",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Hungary",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 6.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Poland",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 9.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Sweden",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 8.0,
+"roomNights": 28.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 17,
+"date": "2026-07-17",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 58.0,
+"roomNights": 72.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Hungary",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Ireland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Kenya",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Lebanon",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "Tunisia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 16.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 18,
+"date": "2026-07-18",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 9.0,
+"roomNights": 16.2
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Austria",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 22.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 21.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Jordan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "New Zealand",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 16.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 16.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 9.0,
+"roomNights": 72.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 19,
+"date": "2026-07-19",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 13.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 8.0,
+"roomNights": 20.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 21.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 21.9
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 4.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Kazakhstan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 16.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Mauritius",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Netherlands",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Qatar",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 16.8
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 11.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Spain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Switzerland",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 13.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 14.0,
+"roomNights": 75.6
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 20,
+"date": "2026-07-20",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 35.0,
+"roomNights": 59.85
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 14.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 4.0,
+"roomNights": 8.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "South Africa",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 21,
+"date": "2026-07-21",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 15.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 8.0,
+"roomNights": 14.96
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.5
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Azerbaijan",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Belgium",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 18.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 20.01
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 16.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 23.01
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Kuwait",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 4.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.99
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Tunisia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "Turkey",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 13.0,
+"roomNights": 65.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 22,
+"date": "2026-07-22",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 7.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "UAE Residences",
+"isResidence": true,
+"arrivalRooms": 26.0,
+"roomNights": 47.06
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Australia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Bahrain",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Belarus",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Canada",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 14.01
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "China",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 10.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Denmark",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "France",
+"isResidence": false,
+"arrivalRooms": 3.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Germany",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 12.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "India",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 1.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Latvia",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Mauritius",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 3.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Morocco",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 5.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Norway",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Russia",
+"isResidence": false,
+"arrivalRooms": 6.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Saudi Arabia",
+"isResidence": false,
+"arrivalRooms": 5.0,
+"roomNights": 15.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "United Kingdom",
+"isResidence": false,
+"arrivalRooms": 9.0,
+"roomNights": 46.98
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "United States",
+"isResidence": false,
+"arrivalRooms": 2.0,
+"roomNights": 6.0
+},
+{
+"year": 2026,
+"month": 7,
+"day": 23,
+"date": "2026-07-23",
+"country": "Ukraine",
+"isResidence": false,
+"arrivalRooms": 1.0,
+"roomNights": 2.0
+}
+]
